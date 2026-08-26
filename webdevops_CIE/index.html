@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Event & Help Desk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CHARUSAT</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#registration">Registration</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event-container">
+
+                <div class="event-card">
+                    <h3>Technical Seminar</h3>
+                    <p><b>Date:</b> 10 September 2026</p>
+                    <p><b>Venue:</b> 229 Depstar</p>
+                    <p>Learn about new technology and industry trends.</p>
+                    <button onclick="location.href='#registration'">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Hackathon</h3>
+                    <p><b>Date:</b> 18 September 2026</p>
+                    <p><b>Venue:</b> 228 Computer Lab</p>
+                    <p>Build a useful project and solve real problems.</p>
+                    <button onclick="location.href='#registration'">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Web Development Workshop</h3>
+                    <p><b>Date:</b> 25 September 2026</p>
+                    <p><b>Venue:</b> Lab 108</p>
+                    <p>Learn and practice HTML and CSS.</p>
+                    <button onclick="location.href='#registration'">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Project Exhibition</h3>
+                    <p><b>Date:</b> 30 September 2026</p>
+                    <p><b>Venue:</b> 329 Main Auditorium</p>
+                    <p>Show your project and learn from other students.</p>
+                    <button onclick="location.href='#registration'">Register Now</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="gallery">
+            <h2>CHARUSAT Event Gallery</h2>
+
+            <div class="gallery-container">
+
+                <div class="photo-box">
+                    <img src="images/photo1.jpg" alt="CHARUSAT event">
+                    <p>CHARUSAT Event</p>
+                </div>
+
+                <div class="photo-box">
+                    <img src="images/photo2.jpg" alt="Cognizance 2024">
+                    <p>Cognizance 2024</p>
+                </div>
+
+                <div class="photo-box">
+                    <img src="images/photo3.jpg" alt="CHARUSAT achievement">
+                    <p>CHARUSAT Achievement</p>
+                </div>
+
+                <div class="photo-box">
+                    <img src="images/photo4.jpg" alt="Anand Startup Summit">
+                    <p>Anand Startup Summit</p>
+                </div>
+
+                <div class="photo-box">
+                    <img src="images/photo5.jpg" alt="Semiconductor Summit 2.0">
+                    <p>Semiconductor Summit 2.0</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="registration">
+            <h2>Event Registration</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Student ID</label>
+                    <input type="text" placeholder="Enter student ID">
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter email">
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" placeholder="Enter mobile number">
+                </div>
+
+                <div class="form-group">
+                    <label>Select Event</label>
+                    <select>
+                        <option>Select an event</option>
+                        <option>Technical Seminar</option>
+                        <option>Hackathon</option>
+                        <option>Web Development Workshop</option>
+                        <option>Project Exhibition</option>
+                    </select>
+                </div>
+
+                <div class="gender">
+                    <label>Gender</label>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Register</button>
+                    <button type="reset" class="reset">Reset</button>
+                </div>
+
+            </form>
+        </section>
+
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+
+                <div class="faq-box">
+                    <h3>How can I register for an event?</h3>
+                    <p>Fill in the registration form and click the Register button.</p>
+                </div>
+
+                <div class="faq-box">
+                    <h3>Is event registration free?</h3>
+                    <p>Yes, registration for these college events is free.</p>
+                </div>
+
+                <div class="faq-box">
+                    <h3>Where will the event be conducted?</h3>
+                    <p>The venue is mentioned on each event card.</p>
+                </div>
+
+                <div class="faq-box">
+                    <h3>Can I participate in more than one event?</h3>
+                    <p>Yes, students can register for more than one event.</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: depstar5@charusat.edu.in</p>
+            <p>For any event-related questions, contact the Student Help Desk.</p>
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 Student Events<br>
+        CHARUSAT
+    </footer>
+
+</body>
+</html>
